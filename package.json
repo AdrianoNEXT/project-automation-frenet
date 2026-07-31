@@ -1,0 +1,18 @@
+{
+  "name": "projeto-automacao-frenet",
+  "version": "1.0.0",
+  "description": "Automação Cypress + Cucumber - Cadastro Frenet",
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run",
+    "test": "cypress run",
+    "test:smoke": "cypress run --env tags=@smoke",
+    "test:regressivo": "cypress run --env tags=@regressivo",
+    "ci": "cypress run --browser chrome --env tags=@smoke"
+  },
+  "devDependencies": {
+    "@badeball/cypress-cucumber-preprocessor": "^26.0.0",
+    "@bahmutov/cypress-esbuild-preprocessor": "^2.2.8",
+    "cypress": "^15.19.0"
+  }
+}
